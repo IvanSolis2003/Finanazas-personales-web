@@ -4,6 +4,8 @@
 
 App para grupos de personas (parejas, roommates, familias, amigos) que comparten gastos: registra ingresos y gastos, propone compras con sistema de votación/aprobación, define metas de ahorro grupales y avisa automáticamente cuando algo se sale de rango.
 
+**En vivo:** [finanzas.iasmtech.com](https://finanzas.iasmtech.com)
+
 ## Qué resuelve
 
 Llevar cuentas compartidas a mano (o en un Excel que nadie actualiza) genera peleas y desconfianza. GrupoFinanzas centraliza gastos, calcula automáticamente quién le debe a quién, y convierte cualquier compra grande en una propuesta que el grupo aprueba por mayoría o unanimidad antes de gastar.
